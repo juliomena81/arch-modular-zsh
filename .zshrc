@@ -64,8 +64,8 @@ if [[ -z $_ZSHRC_LOADED ]]; then
         source /usr/share/zsh/plugins/zsh-sudo/sudo.plugin.zsh
     [[ -f /usr/share/zsh/plugins/zpy/zpy.plugin.zsh ]] &&
         source /usr/share/zsh/plugins/zpy/zpy.plugin.zsh
-    [[ -f /usr/share/doc/find-the-command/ftc.zsh ]] &&
-        source /usr/share/doc/find-the-command/ftc.zsh askfirst
+    #[[ -f /usr/share/doc/find-the-command/ftc.zsh ]] &&
+    #    source /usr/share/doc/find-the-command/ftc.zsh askfirst
     [[ -f /usr/share/zsh/plugins/fast-syntax-highlighting/fast-syntax-highlighting.plugin.zsh ]] &&
         source /usr/share/zsh/plugins/fast-syntax-highlighting/fast-syntax-highlighting.plugin.zsh
 
@@ -80,3 +80,5 @@ if [[ -z $_ZSHRC_LOADED ]]; then
         _zsh_autosuggest_bind_widgets
     fi
 fi
+
+fastfetch
