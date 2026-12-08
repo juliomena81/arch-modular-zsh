@@ -109,8 +109,8 @@ cpfile() {
         print -u2 'uso: cpfile <archivo>'
         return 1
     }
-    if ((! $+commands[wl - copy])); then
-        print -u2 'wl-copy no disponible (requiere Wayland)'
+    if ! command -v wl-copy >/dev/null 2>&1; then
+        print -u2 'wl-copy no disponible (instala wl-clipboard)'
         return 1
     fi
     bat -p -- "$1" | wl-copy
